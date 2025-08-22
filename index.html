@@ -1,0 +1,138 @@
+<!DOCTYPE html> <!-- Define que o documento está usando HTML5 -->
+<html lang="pt-br"> <!-- Define o idioma da página como português do Brasil -->
+
+<head>
+  <meta charset="UTF-8" /> <!-- Permite o uso de acentos e caracteres especiais -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Garante que a página se adapte bem a celulares e tablets -->
+  <title>Five Nights at Freddy's</title> <!-- Título que aparece na aba do navegador -->
+  <link rel="stylesheet" href="stylecpindamonhamgaba.css"> <!-- Conecta o HTML ao arquivo de estilos CSS -->
+</head>
+
+<body> <!-- Início do conteúdo visível da página -->
+
+  <!--  Cabeçalho com título e subtítulo -->
+  <header>
+    <h1>Five Nights at Freddy's</h1> <!-- Título principal da página -->
+    <p>O terror por trás dos animatrônicos</p> <!-- Subtítulo explicativo -->
+  </header>
+
+  <!--  Seção com o resumo da história do jogo -->
+  <section>
+    <h2>Resumo da História</h2>
+    <p>
+      FNAF é uma franquia de terror criada por Scott Cawthon. A história gira em torno da pizzaria Freddy Fazbear’s Pizza, onde animatrônicos assassinos são possuídos por espíritos de crianças mortas. O vilão central, William Afton, é responsável pelos assassinatos e pela criação dos robôs. A saga se desenrola em múltiplos jogos, livros e até um filme, revelando uma trama cheia de mistério, vingança e horror sobrenatural.
+      <!-- Texto explicando o enredo principal da saga -->
+    </p>
+  </section>
+
+  <!--  Seção com imagens dos personagens principais -->
+  <section>
+    <h2>Personagens Principais</h2>
+    <div class="character-grid"> <!-- Grade que organiza as imagens lado a lado -->
+      <img src="freddy.jpeg" alt="Freddy" /> <!-- Imagem do personagem com descrição acessível -->
+      <img src="bonnie.jpeg" alt="Bonnie" />
+      <img src="chica.jpeg" alt="Chica" />
+      <img src="foxy.jpeg" alt="Foxy" />
+      <img src="springtrap.jpeg" alt="Springtrap" />
+    </div>
+  </section>
+
+  <!--  Seção com a linha do tempo dos jogos da franquia -->
+  <section>
+    <h2>Linha do Tempo dos Jogos</h2>
+    <div class="timeline"> <!-- Container com estilo especial para eventos -->
+      <!-- Cada item representa um jogo e seu ano de lançamento -->
+      <div class="timeline-item"><strong>2014 – FNAF 1:</strong> Se torne um vigia noturno, e tente sobreviver aos animatrônicos .</div>
+      <div class="timeline-item"><strong>2015 – FNAF 2:</strong> Novos robôs e a famosa Mordida de 87.</div>
+      <div class="timeline-item"><strong>2015 – FNAF 3:</strong> Springtrap aparece, revelando o passado de Afton.</div>
+      <div class="timeline-item"><strong>2016 – Sister Location:</strong> Os Funtime projetados para capturar crianças aparecem.</div>
+      <div class="timeline-item"><strong>2021 – Security Breach:</strong> Mega Pizzaplex Freddy Fazbear, sobreviva aos animatrônicos com a ajuda de Freddy .</div>
+    </div>
+  </section>
+
+  <!--  Seção com tabela comparativa dos animatrônicos -->
+  <section>
+    <h2>Comparativo de Animatrônicos</h2>
+    <table> <!-- Tabela com três colunas: nome, função e estreia -->
+      <tr>
+        <th>Personagem</th> <!-- Cabeçalho da coluna de nome -->
+        <th>Função</th> <!-- Cabeçalho da coluna de papel no jogo -->
+        <th>Primeira Aparição</th> <!-- Cabeçalho da coluna de estreia -->
+      </tr>
+      <!-- Linhas com dados de cada personagem -->
+      <tr>
+        <td>Freddy Fazbear</td>
+        <td>Líder dos animatrônicos</td>
+        <td>FNAF 1</td>
+      </tr>
+      <tr>
+        <td>Springtrap</td>
+        <td>Vilão possuído por Afton</td>
+        <td>FNAF 3</td>
+      </tr>
+      <tr>
+        <td>Glamrock Freddy</td>
+        <td>Aliado do jogador</td>
+        <td>Security Breach</td>
+      </tr>
+    </table>
+  </section>
+
+  <!--  Seção com lista de eventos importantes da história -->
+  <section>
+    <h2>Principais Eventos da Saga</h2>
+    <ol> <!-- Lista ordenada (numerada) -->
+      <li>Assassinatos cometidos por William Afton</li>
+      <li>Possessão dos animatrônicos pelas almas das crianças</li>
+      <li>Transformação de Afton em Springtrap</li>
+      <li>Incêndio na pizzaria e tentativa de encerramento da maldição</li>
+      <li>Reaparecimento em Security Breach com novos robôs</li>
+    </ol>
+  </section>
+
+  <!--  Seção com formulário para o visitante enviar sua opinião -->
+  <section>
+    <h2>Envie sua opinião sobre FNAF</h2>
+    <form id="fnafForm"> <!-- Formulário com campos obrigatórios -->
+      <label for="email">Seu e-mail:</label> <!-- Rótulo do campo de e-mail -->
+      <input type="email" id="email" name="email" required> <!-- Campo para digitar o e-mail -->
+
+      <label for="mensagem">Sua mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="4" required></textarea> <!-- Campo para escrever a opinião -->
+
+      <label for="personagem">Personagem favorito:</label>
+      <select id="personagem" name="personagem"> <!-- Menu suspenso com opções -->
+        <option value="freddy">Freddy</option>
+        <option value="bonnie">Bonnie</option>
+        <option value="chica">Chica</option>
+        <option value="foxy">Foxy</option>
+        <option value="springtrap">Springtrap</option>
+      </select>
+
+      <button type="submit">Enviar</button> <!-- Botão para enviar o formulário -->
+    </form>
+
+    <!-- Mensagem que aparece após o envio -->
+    <p id="mensagemEnviada" style="display:none;"> Enviado com sucesso!</p>
+  </section>
+
+  <!--  Rodapé com créditos e links externos -->
+  <footer>
+    <p>&copy; Página dos guri Aleki, Paulinpin, Elias — todos os direitos reservados!</p>
+    <p>
+      <!-- Links para o site oficial e para os jogos na Steam -->
+      <a href="https://www.scottgames.com" target="_blank">Site oficial do criador</a> |
+      <a href="https://store.steampowered.com/search/?term=fnaf" target="_blank">Jogos na Steam</a>
+    </p>
+  </footer>
+
+  <!--  Script que mostra a mensagem de sucesso ao enviar o formulário -->
+  <script>
+    document.getElementById("fnafForm").addEventListener("submit", function(e) {
+      e.preventDefault(); // Impede que a página recarregue ao enviar
+      document.getElementById("mensagemEnviada").style.display = "block"; // Exibe a mensagem de sucesso
+    });
+  </script>
+
+</body>
+</html>
